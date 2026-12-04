@@ -36,7 +36,7 @@ class WindowsPackageTests(unittest.TestCase):
         archive = builder.create_share_package(executable, folder)
         self.assertEqual(archive.name, "ACC-Windows-2.2.0.zip")
         self.assertEqual({path.name for path in folder.iterdir()},
-                         {executable.name, executable.name + ".sha256", "LEGGIMI.txt"})
+                         {executable.name, executable.name + ".sha256", "LEGGIMI.txt", "LICENSE.txt"})
         digest = hashlib.sha256(executable.read_bytes()).hexdigest()
         self.assertEqual((folder / (executable.name + ".sha256")).read_text(),
                          f"{digest}  {executable.name}\n")

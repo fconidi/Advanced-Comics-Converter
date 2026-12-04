@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: advanced-comics-converter
 Upstream-Contact: Franco Conidi <fconidi@gmail.com>
-Source: https://github.com/fconidi/comics-converter
+Source: https://github.com/fconidi/Advanced-Comics-Converter
 
 Files: *
 Copyright: 2025 Franco Conidi <fconidi@gmail.com>

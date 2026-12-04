@@ -153,6 +153,7 @@ def create_share_package(executable, folder):
         f"{digest}  {executable.name}\n", encoding="ascii")
     instructions = (ROOT / "SHARE_README.txt").read_text(encoding="utf-8")
     (folder / "LEGGIMI.txt").write_text(instructions.format(executable=executable.name), encoding="utf-8-sig")
+    shutil.copy2(ROOT.parent / "LICENSE", folder / "LICENSE.txt")
     archive = folder.parent / f"{folder.name}.zip"
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as handle:
         for path in sorted(folder.iterdir()):
@@ -173,6 +174,7 @@ def create_script_package(payload, folder):
         shutil.copy2(source, folder / name)
     for name in ("runtime", "tools"):
         shutil.copytree(payload / name, folder / name)
+    shutil.copy2(ROOT.parent / "LICENSE", folder / "LICENSE.txt")
     instructions = (ROOT / "FOLDER_README.txt").read_text(encoding="utf-8")
     (folder / "LEGGIMI.txt").write_text(instructions, encoding="utf-8-sig")
     archive = folder.parent / f"{folder.name}.zip"
@@ -282,6 +284,7 @@ def build(cache, wheels, output_directory, payload_directory=None, compiler=None
             (stage / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / name, stage / name)
         shutil.copy2(go_root / "LICENSE", stage / "GO-LICENSE.txt")
+        shutil.copy2(ROOT.parent / "LICENSE", stage / "LICENSE.txt")
         runtime = stage / "runtime"
         extract_zip(cache / "python-3.14.8-embed-amd64.zip", runtime)
         (runtime / "python314._pth").write_text("python314.zip\n.\nLib/site-packages\nimport site\n", encoding="ascii")

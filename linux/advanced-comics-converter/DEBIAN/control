@@ -8,7 +8,7 @@ Recommends: python3-gi, gir1.2-gtk-3.0, unrar | unrar-free | 7zip | p7zip-full |
 Suggests: imagemagick, pdftk | pdftk-java, unzip, zenity, parallel, file
 Section: graphics
 Priority: optional
-Homepage: https://github.com/fconidi/comics-converter
+Homepage: https://github.com/fconidi/Advanced-Comics-Converter
 Description: Verified CBZ/CBR to PDF converter with a native GTK desktop
  Convert comics with natural page order, original quality or optional JPEG,
  source fingerprints, validated atomic PDFs and supervised parallel processes.
