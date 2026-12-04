@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Advanced Comics Converter
+Name[it]=Comics Converter
+Comment=Convert CBZ/CBR files to PDF
+Comment[it]=Converti file CBZ/CBR in PDF
+Exec=advanced-comics-converter --gui %F
+Icon=advanced-comics-converter
+Terminal=false
+MimeType=application/vnd.comicbook+zip;application/vnd.comicbook-rar;
+Categories=Graphics;
+Keywords=comic;cbz;cbr;pdf;converter;

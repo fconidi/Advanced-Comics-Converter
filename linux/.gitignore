@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.deb
+*.deb.sha256
+dist/
+build/
+SHA256SUMS

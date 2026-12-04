@@ -1,0 +1,18 @@
+Package: advanced-comics-converter
+Version: 2.5.0
+Architecture: all
+Maintainer: Franco Conidi <fconidi@gmail.com>
+Installed-Size: 132
+Depends: bash (>= 4.1), python3 (>= 3.11), python3-img2pdf (>= 0.6), python3-pikepdf (>= 9), python3-pil (>= 10), python3-rarfile (>= 4.2)
+Recommends: python3-gi, gir1.2-gtk-3.0, unrar | unrar-free | 7zip | p7zip-full | unar
+Suggests: imagemagick, pdftk | pdftk-java, unzip, zenity, parallel, file
+Section: graphics
+Priority: optional
+Homepage: https://github.com/fconidi/comics-converter
+Description: Verified CBZ/CBR to PDF converter with a native GTK desktop
+ Convert comics with natural page order, original quality or optional JPEG,
+ source fingerprints, validated atomic PDFs and supervised parallel processes.
+ .
+ Includes per-comic progress, destination selection, timeouts, cancellation,
+ retries, JSON logs and automatic English/Italian/Spanish/German/French UI.
+ The previous Bash/Zenity workflow remains available with --legacy.

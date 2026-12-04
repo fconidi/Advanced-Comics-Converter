@@ -1,0 +1,6 @@
+#!/bin/bash
+# Works both after installation and from the extracted package/source tree.
+set -euo pipefail
+ACC_BIN_DIRECTORY=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+ACC_ENTRY="$ACC_BIN_DIRECTORY/../share/advanced-comics-converter/acc.py"
+exec python3 "$ACC_ENTRY" "$@"

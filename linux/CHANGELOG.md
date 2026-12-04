@@ -1,42 +1,50 @@
+## v2.5.0 - 2026-12-04
+
+- IT: Il programma è ora gratuito e open source; i pacchetti si scaricano dalle release GitHub.
+- EN: The program is now free and open source; packages are downloaded from GitHub releases.
+
+## v2.4.0 - 2026-10-16
+
+- IT: Nuova opzione «Includi sottocartelle» nella GUI (salvata nelle preferenze) e `--no-recursive` da terminale: si può aggiungere una cartella con tutte le sottocartelle (predefinito, invariato) oppure solo i fumetti al suo interno.
+- EN: New "Include subfolders" option in the GUI (saved in preferences) and `--no-recursive` in the terminal: add a folder with all its subfolders (default, unchanged) or only the comics directly inside it.
+
+## v2.3.0 - 2026-10-10
+
+- IT/EN: Aggiunta alla documentazione la schermata della GUI Linux 2.3.0 / Added the Linux 2.3.0 GUI screenshot to the documentation.
+
+- IT: Protegge log da collisioni con sorgenti/PDF e alias; annullamento dopo EOF,
+  stderr/progressi/task limitati, sincronizzazione delle directory.
+- IT: Preparazione GTK asincrona, percorsi esatti, preferenze XDG, filtri, durata,
+  copia errori e messaggi strutturati in cinque lingue. Runner di rilascio isolato.
+- EN: Protect logs from source/PDF collisions and aliases; supervise cancellation
+  after EOF, bound output/jobs, sync publication directories.
+- EN: Background GTK preparation, exact paths, XDG preferences, result filters,
+  duration/error copying and translated messages; isolated release-check runner.
+
 # Changelog
-
-## [2.4.0] - 2026-10-16
-
-### Versione italiana
-
-- Nuova opzione «Includi sottocartelle» (salvata nelle preferenze) e `--no-recursive` da terminale: una cartella può essere aggiunta con o senza le sue sottocartelle. Il comportamento predefinito non cambia.
-
-### English version
-
-- New "Include subfolders" option (saved in preferences) and `--no-recursive` in the terminal: add a folder with or without its subfolders. The default behavior is unchanged.
-
-## [2.3.0] - 2026-10-10
-
-### Versione italiana
-
-- Protetti i log da collisioni con archivi, PDF e alias; limitati output e lavori del supervisore, migliorato l'annullamento.
-- Aggiunte preferenze XDG, filtri e durata dei risultati, preparazione GTK asincrona e messaggi in cinque lingue.
-- Documentata la nuova finestra GTK con una schermata della versione 2.3.0.
-
-### English version
-
-- Protect logs from source/PDF collisions and aliases; bound supervisor output and jobs, improve cancellation.
-- Add XDG preferences, result filters and duration, background GTK preparation and five UI languages.
-- Document the new GTK window with a version 2.3.0 screenshot.
 
 ## [2.2.1] - 2026-10-10
 
 ### Versione italiana
 
-- Portato su Linux il motore Python con PDF diretti, verifica delle pagine, output atomico e controllo SHA-256 della sorgente.
-- Aggiunta interfaccia GTK nativa con trascinamento, destinazione, avanzamento, annullamento e ripetizione degli errori.
-- Conservato il flusso Bash/Zenity precedente tramite `--legacy`.
+- Portato il motore Python di ACC-Windows 2.2.1 su Linux con PDF diretti, controllo pagine/immagini, SHA-256 della sorgente e output atomico.
+- Nuova GUI GTK con file/cartelle e trascinamento, destinazione opzionale, stato per fumetto, avanzamento, annullamento, retry e apertura PDF/log.
+- Interfaccia EN/IT/ES/DE/FR con rilevamento locale e scelta esplicita.
+- Supervisore parallelo con timeout indipendente dall'output e arresto dei decoder figli; registrazione JSONL in XDG state.
+- Conservate qualità JPEG opzionale, archivi originali e flusso Bash/Zenity precedente tramite --legacy.
+- I PDF non verificabili o di altre sorgenti richiedono sostituzione esplicita; gli errori preservano i PDF precedenti.
+- Aggiornati dipendenze Debian, launcher, desktop entry e documentazione.
 
 ### English version
 
-- Port the Python engine to Linux with direct PDFs, page verification, atomic output and source SHA-256 checks.
-- Add native GTK file/folder drop, destination selection, progress, cancellation and retry.
-- Retain the previous Bash/Zenity workflow through `--legacy`.
+- Ported the ACC-Windows 2.2.1 Python engine to Linux with direct PDFs, image/page validation, source SHA-256 and atomic output.
+- Added a native GTK desktop with file/folder drop, output selection, per-comic progress, cancellation, retry and PDF/log opening.
+- Reused five UI languages with Linux locale detection and explicit selection.
+- Added supervised parallel workers, independent deadlines, decoder process-tree termination and persistent JSONL logs.
+- Preserved optional JPEG quality, original archives and the previous Bash/Zenity workflow behind --legacy.
+- Unverified/foreign PDFs require explicit replacement; conversion errors preserve existing PDFs.
+- Updated Debian dependencies, launcher, desktop entry and bilingual docs.
+
 
 ## [2.1.0] - 2026-10-06
 
@@ -450,5 +458,4 @@ First stable version of the Advanced Comics Converter script.
 - `⚠️ Breaking Changes` for changes incompatible with previous versions
 
 ---
-
 
