@@ -57,7 +57,7 @@ la lingua può essere scelta nella finestra o con `--language it`.
 
 ### Schermata / Screenshot
 
-![Finestra principale di Advanced Comics Converter Linux 2.3.0 / ACC Linux 2.3.0 main window](docs/screenshots/main-window-2.3.0.png)
+![ACC Linux](../docs/images/linux-main.png)
 
 ### PDF esistenti e protezione dei file
 
@@ -134,7 +134,7 @@ ACC 2.3.0 ports the Windows Python engine and workflow to a native Linux GTK des
 It converts CBZ/CBR archives to verified PDFs with natural page order, source SHA-256,
 atomic publication, bounded parallel workers, independent timeouts and cancellation.
 Original archives remain untouched. Optional JPEG quality from Linux 2.1.0 is retained.
-The [main-window screenshot](docs/screenshots/main-window-2.3.0.png) appears above.
+The [main-window screenshot](../docs/images/linux-main.png) appears above.
 
 Install the `.deb` with APT, then run `advanced-comics-converter --gui`. Required modules
 are Python >=3.11, img2pdf >=0.6, pikepdf >=9, Pillow >=10 and rarfile >=4.2. GTK and
